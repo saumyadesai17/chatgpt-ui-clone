@@ -1,0 +1,11 @@
+.your-chats-text {
+    color: #707070;
+}
+
+.recent-chats {
+    gap: 0.5rem;
+    padding: 0.5rem;
+    background-color: transparent;
+    border: none;
+    color: white;
+}
