@@ -1,24 +1,23 @@
-import { useState } from 'react'
+import { ChevronDown } from 'lucide-react';
 import '../css/RecentChats.css'
 
-function RecentChats() {
-    const [recentChats, setRecentChats] = useState([])
-
-    //write dummy chats
-    const getDummyChats = [
-        { id: 1, name: 'Chat 1' },
-        { id: 2, name: 'Chat 2' },
-        { id: 3, name: 'Chat 3' },
-    ]
-
+function RecentChats({ chats, currentChatId, onSelectChat }) {
     return (
-        <>
-            <div className="your-chats-text">Your chats</div>
-            {/* display recent chats as button */}
-            {getDummyChats.map(chat => (
-                <button className='recent-chats' key={chat.id}>{chat.name}</button>
+        <div className="recent-chats-section">
+            <div className="your-chats-text">
+                <p>Your chats</p>
+                <ChevronDown className="arrow-down-icon" size={16} />
+            </div>
+            {chats.map(chat => (
+                <button
+                    className={`recent-chat-item ${chat.id === currentChatId ? 'active' : ''}`}
+                    key={chat.id}
+                    onClick={() => onSelectChat(chat)}
+                >
+                    {chat.title}
+                </button>
             ))}
-        </>
+        </div>
     )
 }
 

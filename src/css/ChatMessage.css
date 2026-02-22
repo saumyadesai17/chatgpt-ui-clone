@@ -1,0 +1,36 @@
+.message-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 24px;
+    width: 100%;
+    max-width: 700px;
+}
+
+.ai-row {
+    flex-direction: row;
+    gap: 12px;
+}
+
+.user-row {
+    justify-content: flex-end;
+}
+
+.message-bubble {
+    padding: 8px 16px;
+    border-radius: 2rem;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    max-width: 80%;
+}
+
+.user-bubble {
+    background-color: #2f2f2f;
+    color: white;
+}
+
+.ai-bubble {
+    background-color: transparent;
+    color: white;
+    padding-left: 0;
+    border-radius: 0;
+}

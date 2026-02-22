@@ -1,0 +1,98 @@
+.chat-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 16px;
+    position: sticky;
+    top: 0;
+    background-color: #212121;
+    z-index: 10;
+}
+
+.chat-header-left {
+    padding: 8px 10px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    border-radius: 0.6rem;
+}
+
+.chat-header-left:hover {
+    background-color: #424242;
+}
+
+.model-name {
+    font-size: 1.1rem;
+    font-weight: 400;
+    color: white;
+}
+
+.model-version {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #A5AFAF;
+}
+
+.model-arrow {
+    color: #AFAFAF;
+}
+
+.chat-header-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.header-action-btn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background-color: transparent;
+    border: none;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-family: system-ui;
+}
+
+.header-action-btn:hover {
+    background-color: #303030;
+}
+
+.header-icon-btn {
+    background-color: transparent;
+    border: none;
+    color: white;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    padding: 6px;
+    border-radius: 8px;
+}
+
+.header-icon-btn:hover {
+    background-color: #303030;
+}
+
+
+.header-empty-btn {
+    background-color: transparent;
+    border: none;
+    color: white;
+    cursor: default;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border-radius: 50%;
+}
+
+.header-empty-btn:hover {
+    background-color: #424242;
+}
+
+.no-gap {
+    gap: 0.1rem;
+}

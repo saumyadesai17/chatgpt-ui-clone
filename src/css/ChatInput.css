@@ -1,0 +1,77 @@
+.chat-input-wrapper {
+    width: 100%;
+    max-width: 750px;
+    padding: 0 16px 16px 16px;
+    margin: 0 auto;
+}
+
+.chat-input-box {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #2f2f2f;
+    border-radius: 24px;
+    padding: 8px 14px;
+}
+
+.chat-textarea {
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-size: 1rem;
+    font-family: system-ui;
+    resize: none;
+    line-height: 1.5;
+    min-height: 24px;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+.chat-textarea::-webkit-scrollbar {
+    width: 6px;
+}
+
+.chat-textarea::-webkit-scrollbar-thumb {
+    background-color: #444;
+    border-radius: 4px;
+}
+
+.chat-textarea::placeholder {
+    color: #888;
+}
+
+.input-icon-btn {
+    background: transparent;
+    border: none;
+    color: white;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    padding: 6px;
+    border-radius: 50%;
+}
+
+.input-icon-btn:hover {
+    color: white;
+    background-color: #454545;
+}
+
+.input-send-btn {
+    background-color: white;
+    border: none;
+    color: #212121;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.input-send-btn:hover {
+    background-color: #c1c1c1;
+}
