@@ -7,14 +7,14 @@
     gap: 1rem;
 }
 
-.sidebar-header{
+.sidebar-header {
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 10px 5px 5px 5px;
 }
 
-.sidebar-body{
+.sidebar-body {
     padding: 0.5rem;
     display: flex;
     flex-direction: column;
@@ -28,7 +28,7 @@
 .new-chat-button-container {
     color: white;
     border: none;
-    background-color: transparent;   
+    background-color: transparent;
     border-radius: 12px;
     padding: 10px;
     cursor: pointer;
@@ -42,7 +42,7 @@
     background-color: #303030;
 }
 
-.new-chat-button{
+.new-chat-button {
     background-color: transparent;
     border: none;
     color: white;

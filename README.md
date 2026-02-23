@@ -1,16 +1,38 @@
-# React + Vite
+# ChatGPT UI Clone
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A static UI clone of ChatGPT built with React. No API calls — just the frontend layout and interactions.
 
-Currently, two official plugins are available:
+## Screenshots
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+#### 1. Welcome screen (before first message)
 
-## React Compiler
+![Welcome Screen](public/screenshot-welcome.png)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+#### 2. Chat screen (after sending a message)
 
-## Expanding the ESLint configuration
+![Chat Screen](public/screenshot-chat.png)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## How to Run
+
+```bash
+git clone https://github.com/saumyadesai17/chatgpt-ui-clone.git
+```
+
+```
+npm install
+```
+
+```
+npm run dev
+```
+
+Then open `http://localhost:5173` in your browser.
+
+## What's implemented
+
+- Sidebar with top 5 recent chats
+- Welcome screen with centered input
+- Input moves to bottom after first message is sent
+- Static AI responses cycle through on each message
+- ChatGPT 5.2 header with Share button (appears after first message)
+- Component-based structure — each piece is its own file
